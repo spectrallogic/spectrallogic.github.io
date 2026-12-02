@@ -1,0 +1,16 @@
+{
+  "name": "Alan Hourmand",
+  "short_name": "Alan Hourmand",
+  "description": "Portfolio of Alan Hourmand: AI and software, games and XR, art, and video.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111F",
+  "theme_color": "#07111F",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
