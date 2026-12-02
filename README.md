@@ -9,30 +9,17 @@ Portfolio for [spectrallogic.github.io](https://spectrallogic.github.io/). One s
 
 Static HTML, CSS, and JS. No build step. Resumes in `resumes/` have the phone number removed. City and email stay.
 
-## Turn on GitHub Pages
+## GitHub Pages
 
-The site is served from `main` by the workflow in `.github/workflows/pages.yml`.
+Pages is already on for this repo: **Deploy from a branch**, branch **main**, folder **/ (root)**. Merging to `main` publishes [https://spectrallogic.github.io/](https://spectrallogic.github.io/). A `.nojekyll` file stops Jekyll from rewriting the static files.
 
-1. Merge the portfolio into `main`.
-2. Open [Settings → Pages](https://github.com/spectrallogic/spectrallogic.github.io/settings/pages) for this repo.
-3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. If a banner asks you to enable Pages, confirm it.
-5. Open the **Actions** tab. If **Deploy GitHub Pages** did not run, open it and choose **Run workflow** on `main`.
-6. When the run is green, the site is [https://spectrallogic.github.io/](https://spectrallogic.github.io/).
+If the site does not update within a few minutes of the merge, open [Settings → Pages](https://github.com/spectrallogic/spectrallogic.github.io/settings/pages) and set it yourself:
 
-If Settings → Pages returns **403**, or the Source menu is missing:
+1. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+2. Set **Branch** to **main** and the folder to **/ (root)**.
+3. Click **Save**.
 
-- You need admin on `spectrallogic/spectrallogic.github.io`.
-- The repo has to be public.
-- Under **Settings → Actions → General**, allow GitHub Actions, then come back to **Settings → Pages** and choose **GitHub Actions**.
-
-If **GitHub Actions** is not an option, use the branch fallback:
-
-1. **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
-2. Branch **main**, folder **/ (root)**. Save.
-3. Pages will publish the files at the repo root, including this README’s HTML siblings. The Actions workflow will fail while the source is a branch. Disable **Deploy GitHub Pages** from the Actions tab so the red X does not sit on the repo, or leave it and ignore it. The branch source still updates on every push to `main`.
-
-A `.nojekyll` file is in the root so a branch deploy does not run Jekyll.
+If that settings page returns **403**, or the Source menu is missing, you need admin on `spectrallogic/spectrallogic.github.io`, and the repo has to stay public. There is no Actions workflow on purpose: the current Pages source is the branch, and an Actions deploy would fail against it.
 
 ## Add art
 
