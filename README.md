@@ -23,49 +23,37 @@ If that settings page returns **403**, or the Source menu is missing, you need a
 
 ## Add art
 
-Empty slots on the art page are labeled **Empty slot**. They are not sample work.
+The public art page does not show empty slots. Add a piece only when the file is a finished still.
 
 1. Export a JPG or PNG.
-2. Save it as one of these paths:
-
-   - `media/art/01.jpg` character or creature
-   - `media/art/02.jpg` environment
-   - `media/art/03.jpg` prop, material, or texture
-   - `media/art/04.jpg` concept or 2D illustration
-   - `media/art/05.jpg` rig or animation still
-   - `media/art/06.jpg` one more still
-
-3. In `art/index.html`, replace that `<li>` with:
+2. Save it under `media/art/`, for example `media/art/01.jpg`.
+3. In `art/index.html`, add it inside a gallery list:
 
 ```html
 <li>
   <img src="/media/art/01.jpg" width="1200" height="800" alt="What the image actually shows">
-  <p class="slot-help"><strong>Title of the piece.</strong> Tool, year, one sentence.</p>
+  <p><strong>Title of the piece.</strong> Tool, year, one sentence.</p>
 </li>
 ```
 
 4. Commit and push to `main`.
 
-Use a real description in `alt`. Do not leave the words "Empty slot" on a filled image.
+Use a real description in `alt`.
 
 ## Add video
 
+The public video page does not show empty reel slots. Add a clip only when the file is a finished piece.
+
 1. Export an mp4 (H.264) or webm. Keep it short. GitHub will warn on files over 50 MB, and a phone should be able to start playback quickly.
-2. Save it as:
-
-   - `media/video/01.mp4` edited sequence
-   - `media/video/02.mp4` GenAI animation
-   - `media/video/03.mp4` compositing shot
-   - `media/video/04.mp4` short reel
-
-3. In `video/index.html`, replace that `<li>` with:
+2. Save it under `media/video/`, for example `media/video/01.mp4`.
+3. In `video/index.html`, add it:
 
 ```html
 <li>
   <video controls preload="metadata" playsinline width="1280" height="720">
     <source src="/media/video/01.mp4" type="video/mp4">
   </video>
-  <p class="slot-help"><strong>Title.</strong> What it is, and what you did.</p>
+  <p><strong>Title.</strong> What it is, and what you did.</p>
 </li>
 ```
 
