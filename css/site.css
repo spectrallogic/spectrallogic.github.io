@@ -710,6 +710,80 @@ code {
   }
 }
 
+.title-art {
+  display: block;
+  max-width: 400px;
+  margin: 0 0 16px;
+  border: 1px solid var(--line);
+  background: #061018;
+}
+
+.title-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.art-copy {
+  margin: 0;
+  max-width: 42rem;
+  color: var(--muted);
+}
+
+#nefertiti h3,
+#personal h3 {
+  margin: 28px 0 0;
+  font-size: 1.2rem;
+}
+
+.gallery {
+  display: grid;
+  gap: 18px 12px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery a {
+  display: block;
+  border: 1px solid var(--line);
+  background: #061018;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.gallery p,
+.caption {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.piece-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  background: #061018;
+}
+
+@media (min-width: 720px) {
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 960px) {
+  .gallery-props {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
