@@ -157,12 +157,24 @@
         </article>
 
         <article class="project">
-          <a class="project-media" href="https://spectrallogic.github.io/ChessAnime/">
-            <img src="/media/projects/chessanime.png" width="1280" height="800" alt="ChessAnime title screen: pixel lettering over the Moonlit Shrine, with Play the CPU, Pass and play, Online duel, and Cutscene gallery.">
+          <a class="project-media duel" href="https://spectrallogic.github.io/ChessAnime/">
+            <img class="duel-frame is-versus" src="/media/projects/chessanime-versus.webp" width="1280" height="698" alt="ChessAnime versus screen. White pawn Aiko, Lantern Page, faces black queen Noir, Waltz Duchess. The banner reads White pawn takes black queen, exd5, e4 to d5. The preview then shows the hit and the K.O." loading="lazy" decoding="async">
+            <img class="duel-frame is-fight" src="/media/projects/chessanime-fight.webp" width="1280" height="698" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <img class="duel-frame is-ko" src="/media/projects/chessanime-ko.webp" width="1280" height="698" alt="" aria-hidden="true" loading="lazy" decoding="async">
+            <span class="duel-play" aria-hidden="true">Play</span>
           </a>
           <div>
             <h3>ChessAnime</h3>
-            <p>Anime pixel-art chess in the browser. The rules are ordinary chess, including castling, en passant, promotion, checkmate, stalemate, threefold repetition, the 50-move rule, and insufficient material. CPU has five moods. Pass-and-play is one device. Online rooms share a code or a link. There is no game server: moves go over PeerJS WebRTC, or a public MQTT websocket (HiveMQ, then EMQX) when that channel does not open. A capture plays a weapon fight. The score is synthesized classical music that follows the board. The gallery collects 125 cutscenes, and a bit over half of them are jokes. The client is TypeScript.</p>
+            <p>Anime pixel-art chess, and the pieces fight. Every capture, check, castle, and promotion plays a Street Fighter duel between those two fighters: a versus card, a hit, then K.O. En passant and promotion get their own scenes. Twelve fighters, ivory and gold against obsidian and crimson. Dark squares are rosewood, so the black pieces stay readable. CPU has five moods. Pass-and-play is one device. Online rooms share a code or a link. There is no game server: moves go over PeerJS WebRTC, or a public MQTT websocket (HiveMQ, then EMQX) when that channel does not open. The score is synthesized classical music that follows the board. The client is TypeScript.</p>
+            <ul class="chips project-tags" aria-label="ChessAnime">
+              <li>Street Fighter duels</li>
+              <li>12 pixel fighters</li>
+              <li>Rosewood board</li>
+              <li>CPU moods</li>
+              <li>Pass and play</li>
+              <li>Online rooms</li>
+              <li>Adaptive classical</li>
+            </ul>
             <p class="links">
               <a href="https://spectrallogic.github.io/ChessAnime/">Play</a>
               <a href="https://github.com/spectrallogic/ChessAnime">GitHub</a>
