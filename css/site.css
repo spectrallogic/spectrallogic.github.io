@@ -514,6 +514,88 @@ h1 {
   background: #07111f;
 }
 
+.project-media.duel {
+  position: relative;
+  aspect-ratio: 1280 / 698;
+  overflow: hidden;
+  background: #100812;
+  border-color: rgba(231, 194, 122, 0.55);
+}
+
+.project-media.duel:hover,
+.project-media.duel:focus-visible {
+  border-color: var(--amber);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+
+.project-media.duel .duel-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  opacity: 0;
+  animation: duel-frame 12s linear infinite;
+}
+
+.project-media.duel .is-versus {
+  opacity: 1;
+}
+
+.project-media.duel .is-fight {
+  animation-delay: -8s;
+}
+
+.project-media.duel .is-ko {
+  animation-delay: -4s;
+}
+
+@keyframes duel-frame {
+  0%,
+  27.33% {
+    opacity: 1;
+  }
+
+  33.33%,
+  94% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.duel-play {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  right: 10px;
+  padding: 6px 8px;
+  border: 1px solid var(--amber);
+  background: rgba(7, 17, 31, 0.82);
+  color: var(--amber);
+  font-family: var(--pixel);
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.project-media.duel:hover .duel-play,
+.project-media.duel:focus-visible .duel-play {
+  opacity: 1;
+  transform: none;
+}
+
+.project-tags {
+  margin: 0 0 12px;
+}
+
 .media-chart img {
   aspect-ratio: 4 / 3;
   object-fit: contain;
