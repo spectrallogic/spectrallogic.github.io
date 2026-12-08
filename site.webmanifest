@@ -4,8 +4,8 @@
   "description": "Portfolio of Alan Hourmand: AI and software, games and XR, art, and video.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#07111F",
-  "theme_color": "#07111F",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14",
   "icons": [
     {
       "src": "/apple-touch-icon.png",
