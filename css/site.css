@@ -750,6 +750,10 @@ code {
     gap: 22px;
   }
 
+  .project:not(:has(.project-media)) {
+    grid-template-columns: 1fr;
+  }
+
   .slots {
     grid-template-columns: 1fr 1fr 1fr;
   }
